@@ -1,6 +1,9 @@
 {
-    "apkUrl":  "https://github.com/Umar-hub-stack/kashi-tailors-updates/releases/download/v1.3/Kashi-Tailors-v1.3.apk",
-    "versionCode":  4,
-    "versionName":  "1.3",
-    "notes":  "ورژن v1.3: آن لائن ایپ اپ ڈیٹ سسٹم شامل کر دیا گیا ہے، ساتھ ہی وائس سرچ، مکمل واٹس ایپ سلپ اور ایڈمن لاک شدہ پاس ورڈ موجود ہیں۔"
+    "notes":  "ورژن v1.4: کسٹمر ڈیٹا کا مکمل PDF بیک اپ اور اسی PDF سے بحالی، ساتھ ہی ایڈمن سبسکرپشن کنٹرول شامل۔",
+    "versionName":  "1.4",
+    "expiresAt":  "",
+    "accessMessage":  "",
+    "versionCode":  5,
+    "accessActive":  true,
+    "apkUrl":  "https://github.com/Umar-hub-stack/kashi-tailors-updates/releases/download/v1.4/Kashi-Tailors-v1.4.apk"
 }
