@@ -1,9 +1,9 @@
 {
-    "notes":  "ورژن v1.4: کسٹمر ڈیٹا کا مکمل PDF بیک اپ اور اسی PDF سے بحالی، ساتھ ہی ایڈمن سبسکرپشن کنٹرول شامل۔",
-    "versionName":  "1.4",
+    "notes":  "ورژن v1.5: آرڈر \u0027تیار شدہ\u0027 کرنے پر کسٹمر کو خودکار واٹس ایپ میسج کھل جاتا ہے تاکہ وہ اپنے کپڑے آ کر وصول کر سکے۔",
+    "versionName":  "1.5",
     "expiresAt":  "",
     "accessMessage":  "",
-    "versionCode":  5,
+    "versionCode":  6,
     "accessActive":  true,
-    "apkUrl":  "https://github.com/Umar-hub-stack/kashi-tailors-updates/releases/download/v1.4/Kashi-Tailors-v1.4.apk"
+    "apkUrl":  "https://github.com/Umar-hub-stack/kashi-tailors-updates/releases/download/v1.5/Kashi-Tailors-v1.5.apk"
 }
